@@ -24,7 +24,7 @@
     "engine.io": ">=6.6.13",
     "follow-redirects": ">=1.16.0",
     "xmlhttprequest-ssl": ">=1.6.2",
-    "ua-parser-js": ">=1.0.33",
+    "ua-parser-js": ">=2.0.11",
     "is-svg": ">=6.1.0"
   },
   "devDependencies": {
